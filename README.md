@@ -92,6 +92,7 @@
 
 | Repository | Description | Language |
 |---|---|---|
+| [TSMP-Scoreboard-plugin](https://github.com/Lapius7/TSMP-Scoreboard-plugin) | Paper 26.3 plugin: block rankings, areas, projects with progress ETA, and an undo log for Tech SMP | Java |
 | [lapius7.github.io](https://github.com/Lapius7/lapius7.github.io) | Portfolio site ([lapius7.github.io](https://lapius7.github.io)) | HTML |
 | [swarm-build-skill](https://github.com/Lapius7/swarm-build-skill) | A Claude Code skill that makes, with Remotion, a video in which a swarm of colored cursors builds a page | TypeScript |
 | [workerstest.wks.lapius7.com](https://github.com/Lapius7/workerstest.wks.lapius7.com) | A project for checking Cloudflare Workers | TypeScript |
