@@ -94,6 +94,7 @@
 |---|---|---|
 | [lapius7.github.io](https://github.com/Lapius7/lapius7.github.io) | ポートフォリオサイト（[lapius7.github.io](https://lapius7.github.io)） | HTML |
 | [swarm-build-skill](https://github.com/Lapius7/swarm-build-skill) | 色違いのカーソルが群れでページを組み上げていく動画を Remotion で作る Claude Code 用スキル | TypeScript |
+| [ui-template-skill](https://github.com/Lapius7/ui-template-skill) | Terminal・Neo-Brutalism・Minimal の 3 つの UI タイプを再現するエージェント用スキル | CSS |
 | [workerstest.wks.lapius7.com](https://github.com/Lapius7/workerstest.wks.lapius7.com) | Cloudflare Workers の動作確認用プロジェクト | TypeScript |
 | [Lapius7](https://github.com/Lapius7/Lapius7) | GitHub プロフィールの README | — |
 | [repos](https://github.com/Lapius7/repos) | このページ | — |
