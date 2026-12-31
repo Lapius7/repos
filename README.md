@@ -77,6 +77,7 @@
 | [fixiteditor-bgimgchanger](https://github.com/Lapius7/fixiteditor-bgimgchanger) | An extension for Fixit Editor. Change the background image, opacity, blur, and display mode from the settings screen | JavaScript |
 | [dracon](https://github.com/Lapius7/dracon) | A file conversion app for Windows (Tauri + React + ffmpeg) | TypeScript |
 | [lightcapturex](https://github.com/Lapius7/lightcapturex) | An ultra-light game recorder for Windows (GPU hardware encoding) | Rust |
+| [mizukagami](https://github.com/Lapius7/mizukagami) | An AirPlay mirroring receiver for Windows. Shows up to two iPhone and iPad screens at once | Rust |
 | [valorant-matchfound](https://github.com/Lapius7/valorant-matchfound) | A Windows tray app that tells you through a Discord DM when a VALORANT match is found. It keeps updating the mode, map, and teammates' agent picks | Rust |
 | [x-nomoretracking](https://github.com/Lapius7/x-nomoretracking) | A Chrome / Edge extension that removes tracking parameters such as s, t, and a added by "Copy link" on X | JavaScript |
 | [TampermonkeyScripts](https://github.com/Lapius7/TampermonkeyScripts) | A place for my own Tampermonkey user scripts, such as the URL copy for fx○.lapius7.com | JavaScript |
