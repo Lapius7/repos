@@ -77,6 +77,7 @@
 | [fixiteditor-bgimgchanger](https://github.com/Lapius7/fixiteditor-bgimgchanger) | Fixit Editor の拡張機能。設定画面から背景画像・不透明度・ぼかし・表示方法を変えられる | JavaScript |
 | [dracon](https://github.com/Lapius7/dracon) | Windows 向けのファイル変換アプリ（Tauri + React + ffmpeg） | TypeScript |
 | [lightcapturex](https://github.com/Lapius7/lightcapturex) | Windows 向けの超軽量ゲームレコーダー（GPU のハードウェアエンコード） | Rust |
+| [mizukagami](https://github.com/Lapius7/mizukagami) | iPhone と iPad の画面を、2台まで同時に Windows に映す AirPlay ミラーリング受信ソフト | Rust |
 | [valorant-matchfound](https://github.com/Lapius7/valorant-matchfound) | VALORANT のマッチ成立を Discord の DM で知らせる Windows トレイアプリ。モード・マップ・味方のエージェント選択を更新し続ける | Rust |
 | [x-nomoretracking](https://github.com/Lapius7/x-nomoretracking) | X の「リンクをコピー」で付く s・t・a などの追跡パラメータを取り除く Chrome / Edge 拡張機能 | JavaScript |
 | [TampermonkeyScripts](https://github.com/Lapius7/TampermonkeyScripts) | Tampermonkey の自作ユーザースクリプトの置き場。fx○.lapius7.com 版の URL コピーなど | JavaScript |
